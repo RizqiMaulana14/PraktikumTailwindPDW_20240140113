@@ -1,0 +1,107 @@
+[
+  {
+    "id": "v1",
+    "nama": "Bugatti Chiron Super Sport",
+    "harga": "Rp 65.000.000.000",
+    "deskripsi": "Hypercar mewah dengan mesin W16 quad-turbo yang menghasilkan performa ekstrem dan kecepatan lebih dari 440 km/jam.",
+    "image": "https://unsplash.com/photos/WJiSMLedW3o/download?force=true"
+  },
+  {
+    "id": "v2",
+    "nama": "Koenigsegg Jesko",
+    "harga": "Rp 55.000.000.000",
+    "deskripsi": "Mobil performa tinggi asal Swedia dengan desain aerodinamis futuristik dan tenaga lebih dari 1.600 HP.",
+    "image": "https://unsplash.com/photos/xMyu5VQ4su4/download?force=true"
+  },
+  {
+    "id": "v3",
+    "nama": "Pagani Huayra",
+    "harga": "Rp 50.000.000.000",
+    "deskripsi": "Hypercar eksklusif dengan detail interior artistik serta mesin V12 twin-turbo buatan AMG.",
+    "image": "https://b3185117.smushcdn.com/3185117/wp-content/uploads/2024/08/DSC09108-820x461.jpg?lossy=1&strip=1&webp=1"
+  },
+  {
+    "id": "v4",
+    "nama": "McLaren P1",
+    "harga": "Rp 35.000.000.000",
+    "deskripsi": "VHypercar hybrid legendaris dengan kombinasi mesin bensin dan motor listrik untuk akselerasi luar biasa.",
+    "image": "https://unsplash.com/photos/d3Nuz-3LtA8/download?force=true"
+  },
+  {
+    "id": "v5",
+    "nama": "Ferrari LaFerrari",
+    "harga": "Rp 45.000.000.000",
+    "deskripsi": "Mobil hybrid premium Ferrari dengan desain elegan dan performa balap khas Formula 1.",
+    "image": "https://unsplash.com/photos/Wl6OeSGyOf4/download?force=true"
+  },
+  {
+    "id": "v6",
+    "nama": "Pagani Utopia",
+    "harga": "Rp 40.000.000.000",
+    "deskripsi": "topia menawarkan pengalaman berkendara yang emosional dan visual yang lebih mirip patung seni daripada sekadar kendaraan.",
+    "image": "https://d63oxfkn1m8sf.cloudfront.net/6517/5336/3947/12.jpg"
+  },
+  {
+    "id": "v7",
+    "nama": "Lamborghini Sián FKP 37",
+    "harga": "Rp 60.000.000.000",
+    "deskripsi": "Hypercar hybrid pertama Lamborghini dengan desain agresif dan teknologi supercapacitor canggih.",
+    "image": "https://spots.ag/2025/01/04/lamborghini-sian-fkp-37-5ee00-c692704012025182617_1.jpg"
+  },
+  {
+    "id": "v8",
+    "nama": "Aston Martin Valkyrie",
+    "harga": "Rp 70.000.000.000",
+    "deskripsi": "ypercar berteknologi Formula 1 hasil kolaborasi Aston Martin dan Red Bull Racing.",
+    "image": "https://unsplash.com/photos/nNof6k7pUtM/download?force=true"
+  },
+  {
+    "id": "v9",
+    "nama": "Porsche 918 Spyder",
+    "harga": "Rp 30.000.000.000",
+    "deskripsi": "Mobil sport hybrid dengan efisiensi tinggi serta akselerasi yang sangat responsif.",
+    "image": "https://b3185117.smushcdn.com/3185117/wp-content/uploads/2024/08/240802_Porsche-918-Spyder-7.jpg?lossy=1&strip=1&webp=1"
+  },
+  {
+    "id": "v10",
+    "nama": "Rimac Nevera",
+    "harga": "Rp 40.000.000.000",
+    "deskripsi": "Hypercar listrik dengan akselerasi super cepat dan teknologi baterai mutakhir.",
+    "image": "https://cdn.motor1.com/images/mgl/NGeYy2/s1/rimac-nevera-r.jpg"
+  },
+  {
+    "id": "v11",
+    "nama": "Mercedes-AMG ONE",
+    "harga": "Rp 75.000.000.000",
+    "deskripsi": "Hypercar jalan raya dengan mesin turunan Formula 1 dan teknologi balap modern.",
+    "image": "https://unsplash.com/photos/r2QAI4lIros/download?force=true"
+  },
+  {
+    "id": "v12",
+    "nama": "Bugatti Tourbillon",
+    "harga": "Rp 64.000.000.000",
+    "deskripsi": "Penerus legendaris Chiron yang meninggalkan penggunaan Turbo demi mesin V16 8.3L hybrid.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bugatti_Tourbillon_-_01.jpg"
+  },
+  {
+    "id": "v13",
+    "nama": "McLaren Solus GT",
+    "harga": "Rp 55.000.000.000",
+    "deskripsi": "Dengan kokpit tertutup satu kursi dan mesin V10 5.2L yang melengking tajam, mobil ini memberikan pengalaman mengemudi yang paling mendekati jet tempur.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/2023_McLaren_Solus_GT.jpg"
+  },
+  {
+    "id": "v14",
+    "nama": "Hennessey Venom F5",
+    "harga": "Rp 45.000.000.000",
+    "deskripsi": "Hypercar Amerika dengan target kecepatan lebih dari 500 km/jam dan mesin V8 twin-turbo bertenaga besar.",
+    "image": "https://www.yachting-mag.com/upload/iblock/0b7/Hennessey_04.jpeg"
+  },
+  {
+    "id": "v15",
+    "nama": "Apollo Intensa Emozione",
+    "harga": "Rp 40.000.000.000",
+    "deskripsi": "Hypercar ekstrem bergaya futuristik dengan suara mesin V12 yang sangat agresif.",
+    "image": "https://cdn.motor1.com/images/mgl/Jv9wK/s1/apollo-intensa-emozione.jpg"
+  }
+]
